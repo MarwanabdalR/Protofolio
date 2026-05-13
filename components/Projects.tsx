@@ -15,15 +15,31 @@ function Projects() {
           {projects.map((project) => (
             <MagicCard key={project.id}>
               <div className="flex flex-col items-center w-full h-full transform hover:shadow-xl transition-shadow duration-500">
-                <div className="relative w-full h-80 rounded-sm overflow-hidden">
-                  <Image
-                    src={project.img}
-                    alt={project.title}
-                    fill
-                    priority
-                    className="rounded w-full object-cover transform hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
+                {project.link ? (
+                  <Link
+                    href={project.link}
+                    target="_blank"
+                    className="relative w-full h-80 rounded-sm overflow-hidden block cursor-pointer"
+                  >
+                    <Image
+                      src={project.img}
+                      alt={project.title}
+                      fill
+                      priority
+                      className="rounded w-full object-cover transform hover:scale-105 transition-transform duration-500"
+                    />
+                  </Link>
+                ) : (
+                  <div className="relative w-full h-80 rounded-sm overflow-hidden">
+                    <Image
+                      src={project.img}
+                      alt={project.title}
+                      fill
+                      priority
+                      className="rounded w-full object-cover transform hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                )}
                 <div className="pt-5">
                   <h2 className="text-2xl font-bold line-clamp-1 h-[32px]">
                     {project.title}
