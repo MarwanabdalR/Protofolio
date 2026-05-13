@@ -43,6 +43,15 @@ export const cvUrl =
 
 export const projects = [
   {
+    id:9,
+    title: "Al Zekry law firm",
+    des: "A comprehensive website for Al Zekry Law Firm, built with Next.js, TypeScript, and Tailwind CSS. The website features a modern design, responsive layout, and interactive elements to provide an engaging user experience.",
+    img: "/AlZekry.png",
+    iconsList: ["/next.svg", "/ts.svg", "/tailwind.svg", "/vercel.svg"],
+    link: "https://alzekry.com/",
+    // sourceCode: "https://github.com/MarwanabdalR/Al-Zekry-Law-Firm",
+  },
+  {
     id: 1,
     title: "Restaurant Buzzer",
     des: "The goal was to build a solution that handles everything from real-time ordering to restaurant management, ensuring a seamless experience for both customers and admins.",

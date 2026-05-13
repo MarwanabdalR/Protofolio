@@ -46,18 +46,22 @@ function Projects() {
                       ))}
                     </div>
                     <div className="flex items-center justify-center gap-4 text-white-100 text-xs sm:text-lg">
-                      <Link
-                        href={project.sourceCode}
-                        className="flex items-center justify-center gap-1 hover:text-purple"
-                      >
-                        GitHub <FaLocationArrow />
-                      </Link>
-                      <Link
-                        href={project.link}
-                        className="flex items-center justify-center gap-1 hover:text-purple"
-                      >
-                        Demo <FaLocationArrow />
-                      </Link>
+                      {project.sourceCode && (
+                        <Link
+                          href={project.sourceCode}
+                          className="flex items-center justify-center gap-1 hover:text-purple"
+                        >
+                          GitHub <FaLocationArrow />
+                        </Link>
+                      )}
+                      {project.link && (
+                        <Link
+                          href={project.link}
+                          className="flex items-center justify-center gap-1 hover:text-purple"
+                        >
+                          Link <FaLocationArrow />
+                        </Link>
+                      )}
                     </div>
                   </div>
                 </div>
