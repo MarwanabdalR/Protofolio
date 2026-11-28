@@ -15,7 +15,11 @@ function Projects() {
           {projects.map((project) => (
             <MagicCard key={project.id}>
               <div className="flex flex-col items-center w-full h-full transform hover:shadow-xl transition-shadow duration-500">
-                {project.link ? (
+                {!project.img ? (
+                  <div className="relative w-full h-80 rounded-sm bg-gradient-to-br from-[#04071D] to-[#0C0E23] flex items-center justify-center text-2xl font-bold px-4 text-center">
+                    {project.title}
+                  </div>
+                ) : project.link ? (
                   <Link
                     href={project.link}
                     target="_blank"
