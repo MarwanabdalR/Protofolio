@@ -5,7 +5,6 @@ import { DiGoogleCloudPlatform } from "react-icons/di";
 import { FaAws, FaDocker, FaJsSquare, FaMobileAlt, FaNodeJs, FaPython, FaSearch } from "react-icons/fa";
 import {
   FaCss3,
-  FaFacebook,
   FaGitAlt,
   FaGithub,
   FaHtml5,
@@ -43,6 +42,15 @@ export const cvUrl =
 
 export const projects = [
   {
+    id: 1,
+    title: "Restaurant Buzzer (Demo)",
+    des: "The goal was to build a solution that handles everything from real-time ordering to restaurant management, ensuring a seamless experience for both customers and admins.",
+    img: "/Dashboard.PNG",
+    iconsList: ["/next.svg", "/ts.svg", "/tailwind.svg", "/firebase.svg", "/node.svg", "/framer-motion.svg", "/vercel.svg", "/cloudinary.svg"],
+    link: "https://buzzer-restaurant.vercel.app/",
+    sourceCode: "https://github.com/MarwanabdalR/Buzzer-Restaurant",
+  },
+  {
     id:9,
     title: "Al Zekry law firm",
     des: "A comprehensive website for Al Zekry Law Firm, built with Next.js, TypeScript, and Tailwind CSS. The website features a modern design, responsive layout, and interactive elements to provide an engaging user experience.",
@@ -50,24 +58,6 @@ export const projects = [
     iconsList: ["/next.svg", "/ts.svg", "/tailwind.svg", "/vercel.svg"],
     link: "https://alzekry.com/",
     // sourceCode: "https://github.com/MarwanabdalR/Al-Zekry-Law-Firm",
-  },
-  {
-    id: 1,
-    title: "Restaurant Buzzer",
-    des: "The goal was to build a solution that handles everything from real-time ordering to restaurant management, ensuring a seamless experience for both customers and admins.",
-    img: "/Dashboard.PNG",
-    iconsList: ["/next.svg", "/ts.svg", "/tailwind.svg", "/firebase.svg", "/node.svg", "/framer-motion.svg", "/vercel.svg", "/cloudinary.svg"],
-    link: "https://buzzer-restaurant-hyqkxh78h-marwans-projects-3f5c5d0c.vercel.app/",
-    sourceCode: "https://github.com/MarwanabdalR/Buzzer-Restaurant",
-  },
-  {
-    id: 2,
-    title: "Smarter AI GitHub API Integration",
-    des: "A comprehensive Next.js application that provides intelligent GitHub profile analysis, user comparison, and note-taking capabilities. Built with modern web technologies and AI-powered insights.",
-    img: "/Macbook-Pro-16-2110x1286.png",
-    iconsList: ["/vercel.svg", "/ts.svg", "/tailwind.svg", "/next.svg", "/ai.svg"],
-    link: "https://smarter-ai-github-api-integration.vercel.app/",
-    sourceCode: "https://github.com/MarwanabdalR/smarter_ai_github_api_integration",
   },
   {
     id: 3,
@@ -79,22 +69,22 @@ export const projects = [
     sourceCode: "https://github.com/MarwanabdalR/GraduationProject/tree/main/E-ProvaUI",
   },
   {
-    id: 4,
-    title: "User Activity Tracker",
-    des: "A user-Activity Tracker is Rest API that allows admins to track their activities. Built with Node.js, TypeScript, and Express.js.",
-    img: "/user-activity- tracker.jpg",
-    iconsList: ["/node.svg", "/ts.svg", "/docker.svg", "/kafka.svg", "/jest.svg"],
-    link: "https://github.com/MarwanabdalR/EyegoTask/blob/master/docs/API_DOCUMENTATION.md",
-    sourceCode: "https://github.com/MarwanabdalR/EyegoTask",
-  },
-  {
     id: 5,
     title: "Web Builder",
-    des: "A user-friendly web builder application that allows users to create and customize their own websites with ease. Built with Next.js, TypeScript, and Node.js.",
+    des: "Vibe Coder: an AI-powered tool that turns rough website ideas into detailed prompts using Google Gemini. Built with React, TypeScript, Vite, Tailwind CSS and an Express backend.",
     img: "/webbuilder.PNG",
     iconsList: ["/react.svg", "/ts.svg", "/node.svg", "/ai.svg", "/tailwind.svg"],
     link: "https://web-builder-b1glrildp-marwans-projects-3f5c5d0c.vercel.app/",
     sourceCode: "https://github.com/MarwanabdalR/Web-Builder",
+  },
+  {
+    id: 2,
+    title: "Smarter AI GitHub API Integration",
+    des: "A comprehensive Next.js application that provides intelligent GitHub profile analysis, user comparison, and note-taking capabilities. Built with modern web technologies and AI-powered insights.",
+    img: "/Macbook-Pro-16-2110x1286.png",
+    iconsList: ["/vercel.svg", "/ts.svg", "/tailwind.svg", "/next.svg", "/ai.svg"],
+    link: "https://smarter-ai-github-api-integration.vercel.app/",
+    sourceCode: "https://github.com/MarwanabdalR/smarter_ai_github_api_integration",
   },
   {
     id: 6,
@@ -106,23 +96,32 @@ export const projects = [
     sourceCode: "https://github.com/MarwanabdalR/Assement",
   },
   {
-    id: 7,
-    title: "متتبع الاموال",
-    des: "تطبيق ويب بسيط ومفيد لمتابعة الأموال الشخصية باللغة العربية. يساعدك على تتبع أرصدتك الأسبوعية وحساب المكاسب والخسائر بسهولة.",
-    img: "/Macbook-Air-1559x975.png",
-    iconsList: ["/vercel.svg", "/js.svg", "/tailwind.svg"],
-    link: "https://finance-tracker-nine-self.vercel.app/",
-    sourceCode: "https://github.com/MarwanabdalR/finance-tracker",
+    id: 10,
+    title: "Employee Tracker (Chrome Extension)",
+    des: "A Chrome extension for employee attendance and break tracking, with an admin dashboard and Google Sheets as the cloud database.",
+    img: "",
+    iconsList: ["/js.svg"],
+    link: "https://chromewebstore.google.com/detail/tracker-za3tar/ofnpikdgklfaonmoaofbjmbfehijkdpc",
+    sourceCode:"https://chromewebstore.google.com/detail/tracker-za3tar/ofnpikdgklfaonmoaofbjmbfehijkdpc"
   },
   {
-    id: 8,
-    title: "MAGG LANDING PAGE",
-    des: "A landing page for MAGG company. Built with Next.js, TypeScript",
-    img: "/web.PNG",
-    iconsList: ["/next.svg", "/ts.svg", "/tailwind.svg"],
-    link: "https://magg-five.vercel.app/",
-    sourceCode: "https://github.com/MarwanabdalR/MAGG",
-  }
+    id: 4,
+    title: "User Activity Tracker",
+    des: "A user-Activity Tracker is Rest API that allows admins to track their activities. Built with Node.js, TypeScript, and Express.js.",
+    img: "/user-activity- tracker.jpg",
+    iconsList: ["/node.svg", "/ts.svg", "/docker.svg", "/kafka.svg", "/jest.svg"],
+    link: "https://github.com/MarwanabdalR/EyegoTask/blob/master/docs/API_DOCUMENTATION.md",
+    sourceCode: "https://github.com/MarwanabdalR/EyegoTask",
+  },
+  {
+    id: 11,
+    title: "P2P Automation Bot",
+    des: "An automation bot for P2P deposit and withdrawal work, built with Python.",
+    img: "",
+    iconsList: ["/node.svg"],
+    link:"https://airtm-script-bot-five.vercel.app/",
+    sourceCode:"https://airtm-script-bot-five.vercel.app/"
+  },
 ];
 
 const date = new Date();
@@ -208,11 +207,6 @@ export const socialMedia = [
     id: 2,
     link: "https://www.linkedin.com/in/marwan-abdalrady-57b87b222/",
     icon: <FaLinkedin />,
-  },
-  {
-    id: 3,
-    link: "https://www.facebook.com/mrwan.abdalrady.5",
-    icon: <FaFacebook />,
   },
   {
     id: 4,

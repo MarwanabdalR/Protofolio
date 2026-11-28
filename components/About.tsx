@@ -25,7 +25,7 @@ function About() {
             </div>
             <div className="!leading-relaxed text-sm md:text-lg flex-1 text-start">
               <p>
-                I’m Marwan Abdalrady, MERN Stack Developer skilled in React.js, Next.js, and Node.js, 
+                I’m Marwan Abdalrady, Software Engineer skilled in React.js, Next.js, and Node.js, 
                 with additional expertise in automation scripting using Python and Selenium. Passionate about building 
                 scalable applications and automation systems.
               </p>
