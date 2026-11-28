@@ -125,7 +125,7 @@ export const projects = [
 ];
 
 const date = new Date();
-const yearsOfExperience = date.getFullYear() - 2025;
+const yearsOfExperience = date.getFullYear() - 2024;
 const projectsCompleted = 15;
 const clients = 2;
 
