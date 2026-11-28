@@ -45,41 +45,48 @@ function Projects() {
                   </div>
                 )}
                 <div className="pt-5">
-                  <h2 className="text-2xl font-bold line-clamp-1 h-[32px]">
+                  <h2 className="text-lg sm:text-2xl font-bold">
                     {project.title}
                   </h2>
-                  <p className="mt-3 text-sm text-white-100 line-clamp-4 h-[80px]">
+                  <p className="mt-3 text-xs sm:text-sm text-white-100">
                     {project.des}
                   </p>
-                  <div className="flex justify-between items-center gap-x-3 mt-5">
-                    <div className="flex -space-x-1 overflow-hidden ps-1 py-2">
+                  <div className="flex flex-wrap justify-between items-center gap-x-3 gap-y-2 mt-5">
+                    <div className="flex -space-x-2 overflow-hidden ps-1 py-2 max-w-full">
                       {project.iconsList?.map((icon, index) => (
                         <div
                           key={index}
-                          className="border rounded-full bg-gradient-to-r from-[#04071D] to-[#0C0E23] lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
-                          style={{
-                            transform: `translateX(-${5 * index + 2}px)`,
-                          }}
+                          className="border rounded-full bg-gradient-to-r from-[#04071D] to-[#0C0E23] lg:w-10 lg:h-10 w-8 h-8 shrink-0 flex justify-center items-center"
                         >
                           <Image src={icon} alt={`icon-${index}`} width={40} height={40} className="p-2" />
                         </div>
                       ))}
                     </div>
                     <div className="flex items-center justify-center gap-4 text-white-100 text-xs sm:text-lg">
-                      {project.sourceCode && (
+                      {project.sourceCode && project.sourceCode !== project.link && (
                         <Link
                           href={project.sourceCode}
+                          target="_blank"
                           className="flex items-center justify-center gap-1 hover:text-purple"
                         >
-                          GitHub <FaLocationArrow />
+                          {project.sourceCode.includes("github.com")
+                            ? "GitHub"
+                            : project.sourceCode.includes("chromewebstore.google.com")
+                              ? "Chrome Web Store"
+                              : "Source"}{" "}
+                          <FaLocationArrow />
                         </Link>
                       )}
                       {project.link && (
                         <Link
                           href={project.link}
+                          target="_blank"
                           className="flex items-center justify-center gap-1 hover:text-purple"
                         >
-                          Link <FaLocationArrow />
+                          {project.link.includes("chromewebstore.google.com")
+                            ? "Chrome Web Store"
+                            : "Link"}{" "}
+                          <FaLocationArrow />
                         </Link>
                       )}
                     </div>
