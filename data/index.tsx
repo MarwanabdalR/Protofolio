@@ -87,6 +87,15 @@ export const projects = [
     sourceCode: "https://github.com/MarwanabdalR/smarter_ai_github_api_integration",
   },
   {
+    id: 4,
+    title: "User Activity Tracker",
+    des: "A user-Activity Tracker is Rest API that allows admins to track their activities. Built with Node.js, TypeScript, and Express.js.",
+    img: "/user-activity- tracker.jpg",
+    iconsList: ["/node.svg", "/ts.svg", "/mongodb.svg", "/kafka.svg", "/docker.svg", "/jest.svg"],
+    link: "https://github.com/MarwanabdalR/EyegoTask/blob/master/docs/API_DOCUMENTATION.md",
+    sourceCode: "https://github.com/MarwanabdalR/EyegoTask",
+  },
+  {
     id: 6,
     title: "Sales Dashboard",
     des: "A modern, interactive sales dashboard built with Next.js 15, TypeScript, and Tailwind CSS. This project demonstrates atomic design principles and provides comprehensive data visualization capabilities.",
@@ -103,15 +112,6 @@ export const projects = [
     iconsList: ["/js.svg", "/chrome.svg", "/googlesheets.svg"],
     link: "https://chromewebstore.google.com/detail/tracker-za3tar/ofnpikdgklfaonmoaofbjmbfehijkdpc",
     sourceCode:"https://chromewebstore.google.com/detail/tracker-za3tar/ofnpikdgklfaonmoaofbjmbfehijkdpc"
-  },
-  {
-    id: 4,
-    title: "User Activity Tracker",
-    des: "A user-Activity Tracker is Rest API that allows admins to track their activities. Built with Node.js, TypeScript, and Express.js.",
-    img: "/user-activity- tracker.jpg",
-    iconsList: ["/node.svg", "/ts.svg", "/mongodb.svg", "/kafka.svg", "/docker.svg", "/jest.svg"],
-    link: "https://github.com/MarwanabdalR/EyegoTask/blob/master/docs/API_DOCUMENTATION.md",
-    sourceCode: "https://github.com/MarwanabdalR/EyegoTask",
   },
   {
     id: 11,
